@@ -21,6 +21,7 @@ The releases below are pinned to their validated commits and content hashes. The
 | `edatechpapa.csr-rdl-viewer` | `v0.2.1` | sandboxed-ui | Offline register map viewer for SystemRDL and CSR JSON. | [Repository](https://github.com/EDATECHPAPA/orca-csr-rdl-viewer) |
 | `edatechpapa.gds-preview` | `v0.2.1` | sandboxed-ui | View GDSII layouts offline. | [Repository](https://github.com/EDATECHPAPA/orca-gds-preview) |
 | `edatechpapa.eda-guard` | `v0.2.1` | trusted-worker | Refuses dangerous commands sent to terminals. | [Repository](https://github.com/EDATECHPAPA/orca-eda-guard) |
+| `edatechpapa.ic-re-viewer` | `v0.1.0` | trusted-worker | Multi-layer IC reverse-engineering stack viewer and annotator for *.re.json files. | [Repository](https://github.com/EDATECHPAPA/orca-ic-re-viewer) |
 
 ## License
 

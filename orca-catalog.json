@@ -476,6 +476,44 @@
           ]
         }
       ]
+    },
+    {
+      "id": "edatechpapa.ic-re-viewer",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/EDATECHPAPA/orca-ic-re-viewer.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Multi-layer IC reverse-engineering stack viewer and annotator for *.re.json files.",
+      "categories": [
+        "eda",
+        "editors"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "a51b476168044e3db991d952c014da4de0742308",
+          "contentHash": "0a21e68eb3cb423e9c08eb0c379fba1beebc41a3498fa46e4bfe309e048ad8e7",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "IC RE Viewer",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "IC RE Viewer"
+            },
+            {
+              "kind": "customEditors",
+              "name": "IC RE Viewer",
+              "detail": ".re.json"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write"
+          ]
+        }
+      ]
     }
   ]
 }
