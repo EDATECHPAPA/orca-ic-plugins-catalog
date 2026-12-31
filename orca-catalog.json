@@ -103,7 +103,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/EDATECHPAPA/orca-calibre-viewer.git",
-        "ref": "v0.1.0"
+        "ref": "v0.2.1"
       },
       "description": "Browse Calibre DRC and LVS reports in your workspace.",
       "categories": [
@@ -111,6 +111,23 @@
         "reports"
       ],
       "releases": [
+        {
+          "version": "0.2.1",
+          "commit": "a6a37e0e08a299404d4d8d4a2bf2c03fca9eab4a",
+          "contentHash": "a49efad1163e1ee2617cf64f472055f45c67d9e773c630f112715e33f76d96ad",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.247",
+          "name": "Calibre Viewer",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Calibre Viewer"
+            }
+          ],
+          "capabilities": [
+            "workspace:read"
+          ]
+        },
         {
           "version": "0.1.0",
           "commit": "ced661c76e98894c8eb9f210cdd6a60561750ed3",
@@ -135,7 +152,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/EDATECHPAPA/orca-eda-regression.git",
-        "ref": "v0.1.0"
+        "ref": "v0.2.0"
       },
       "description": "Analyze simulation and timing logs in a regression dashboard.",
       "categories": [
@@ -143,6 +160,24 @@
         "testing"
       ],
       "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "d8f774bca4008a67751b6397d9ad09b536a4f674",
+          "contentHash": "d91986bdfbdf9521072c209484827bf3cd2f78a27eaffb1c5813b7eb2c046e52",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.247",
+          "name": "EDA Regression",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "EDA Regression"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read"
+          ]
+        },
         {
           "version": "0.1.0",
           "commit": "b95567e19b5f042a376ab1308a31b8ecba9e935e",
@@ -168,7 +203,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/EDATECHPAPA/orca-virtuoso-bridge.git",
-        "ref": "v0.1.0"
+        "ref": "v0.2.1"
       },
       "description": "Monitor and inspect a local Virtuoso Bridge daemon.",
       "categories": [
@@ -176,6 +211,27 @@
         "integration"
       ],
       "releases": [
+        {
+          "version": "0.2.1",
+          "commit": "8901d9895ec4482e77eb5f9d7848ee303f92e995",
+          "contentHash": "a34d2803adfd8c18877f0ea6d159093f621bf68980fcefa3bdf33df2f583df77",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Virtuoso Bridge",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Virtuoso Bridge"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Virtuoso offline"
+            }
+          ],
+          "capabilities": [
+            "settings:own"
+          ]
+        },
         {
           "version": "0.1.0",
           "commit": "b6456278f5e8ecd6988e262ca986cbe6044f9746",
@@ -204,7 +260,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/EDATECHPAPA/orca-lsf-slurm-monitor.git",
-        "ref": "v0.1.0"
+        "ref": "v0.2.1"
       },
       "description": "Monitor LSF and Slurm jobs in the active workspace.",
       "categories": [
@@ -212,6 +268,25 @@
         "monitoring"
       ],
       "releases": [
+        {
+          "version": "0.2.1",
+          "commit": "3960944e717722912ac2d5c1bf49369f7aef620e",
+          "contentHash": "f1899e3d674e6d1137c154e603a0bc00bc09eb5c69042e4a22cc7777f6970d8e",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "LSF Slurm Monitor",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "LSF & Slurm"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "terminal:send",
+            "terminal:read"
+          ]
+        },
         {
           "version": "0.1.0",
           "commit": "1066bf3192d9c83064f5211bf17240cbd26ee9a8",
@@ -238,7 +313,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/EDATECHPAPA/orca-csr-rdl-viewer.git",
-        "ref": "v0.1.0"
+        "ref": "v0.2.1"
       },
       "description": "Offline register map viewer for SystemRDL and CSR JSON.",
       "categories": [
@@ -246,6 +321,27 @@
         "editors"
       ],
       "releases": [
+        {
+          "version": "0.2.1",
+          "commit": "14d4f6524280354e8c2fd9142ded33199be57ce0",
+          "contentHash": "f21b9df4fc6372aa70c15ade0ae0f6ef04faaf44feab1b734b606a8210d40d2e",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.248",
+          "name": "CSR RDL Viewer",
+          "contributes": [
+            {
+              "kind": "customEditors",
+              "name": "CSR RDL Viewer",
+              "detail": ".rdl, .csr.json, csr.json"
+            }
+          ],
+          "fileTypes": [
+            "rdl"
+          ],
+          "editorFileTypes": [
+            "rdl"
+          ]
+        },
         {
           "version": "0.1.0",
           "commit": "a47f24f072d5cd47369c89a08cb43b5227730297",
@@ -274,7 +370,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/EDATECHPAPA/orca-gds-preview.git",
-        "ref": "v0.1.0"
+        "ref": "v0.2.1"
       },
       "description": "View GDSII layouts offline.",
       "categories": [
@@ -282,6 +378,35 @@
         "editors"
       ],
       "releases": [
+        {
+          "version": "0.2.1",
+          "commit": "f489c18e940ef5122f4ab916783b0dd31f5de416",
+          "contentHash": "67f00f738b22b16026b8ab955aed541bc41d549e5a183845098ad0a0e955c132",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.248",
+          "name": "GDS Preview",
+          "contributes": [
+            {
+              "kind": "customEditors",
+              "name": "GDS Preview",
+              "detail": ".gds, .gds2, .gdsii, .oas, .oasis"
+            }
+          ],
+          "fileTypes": [
+            "gds",
+            "gds2",
+            "gdsii",
+            "oas",
+            "oasis"
+          ],
+          "editorFileTypes": [
+            "gds",
+            "gds2",
+            "gdsii",
+            "oas",
+            "oasis"
+          ]
+        },
         {
           "version": "0.1.0",
           "commit": "9726209f8c4f2e3f20434252d9433c4b7a800943",
@@ -314,7 +439,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/EDATECHPAPA/orca-eda-guard.git",
-        "ref": "v0.1.0"
+        "ref": "v0.2.1"
       },
       "description": "Refuses dangerous commands sent to terminals.",
       "categories": [
@@ -322,6 +447,20 @@
         "security"
       ],
       "releases": [
+        {
+          "version": "0.2.1",
+          "commit": "e6f935a5e3808fa9d47b5b9539f6d115c0a5e3dd",
+          "contentHash": "7766f4c07d1abb4633424744128c71bb337b9264a5696e5b30932e1b8b7fb478",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "EDA Guard",
+          "contributes": [
+            {
+              "kind": "hooks",
+              "name": "terminal.send"
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "commit": "cfc6347fe4ffad967d0ad5f0437c55353a1e550a",

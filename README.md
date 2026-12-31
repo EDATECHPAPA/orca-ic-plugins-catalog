@@ -14,13 +14,13 @@ The releases below are pinned to their validated commits and content hashes. The
 | --- | --- | --- | --- | --- |
 | `edatechpapa.systemverilog` | `v1.0.0` | data | SystemVerilog, Verilog, and UVM syntax highlighting and language configuration for Orca. | [Repository](https://github.com/EDATECHPAPA/orca-systemverilog) |
 | `edatechpapa.eda-syntax` | `v0.1.0` | data | Syntax highlighting for EDA constraints, scripts, filelists and analog netlists. | [Repository](https://github.com/EDATECHPAPA/orca-eda-syntax) |
-| `edatechpapa.calibre-viewer` | `v0.1.0` | trusted-worker | Browse Calibre DRC and LVS reports in your workspace. | [Repository](https://github.com/EDATECHPAPA/orca-calibre-viewer) |
-| `edatechpapa.eda-regression` | `v0.1.0` | trusted-worker | Analyze simulation and timing logs in a regression dashboard. | [Repository](https://github.com/EDATECHPAPA/orca-eda-regression) |
-| `edatechpapa.virtuoso-bridge-panel` | `v0.1.0` | trusted-worker | Monitor and inspect a local Virtuoso Bridge daemon. | [Repository](https://github.com/EDATECHPAPA/orca-virtuoso-bridge) |
-| `edatechpapa.lsf-slurm-monitor` | `v0.1.0` | trusted-worker | Monitor LSF and Slurm jobs in the active workspace. | [Repository](https://github.com/EDATECHPAPA/orca-lsf-slurm-monitor) |
-| `edatechpapa.csr-rdl-viewer` | `v0.1.0` | sandboxed-ui | Offline register map viewer for SystemRDL and CSR JSON. | [Repository](https://github.com/EDATECHPAPA/orca-csr-rdl-viewer) |
-| `edatechpapa.gds-preview` | `v0.1.0` | sandboxed-ui | View GDSII layouts offline. | [Repository](https://github.com/EDATECHPAPA/orca-gds-preview) |
-| `edatechpapa.eda-guard` | `v0.1.0` | trusted-worker | Refuses dangerous commands sent to terminals. | [Repository](https://github.com/EDATECHPAPA/orca-eda-guard) |
+| `edatechpapa.calibre-viewer` | `v0.2.1` | trusted-worker | Browse Calibre DRC and LVS reports in your workspace. | [Repository](https://github.com/EDATECHPAPA/orca-calibre-viewer) |
+| `edatechpapa.eda-regression` | `v0.2.0` | trusted-worker | Analyze simulation and timing logs in a regression dashboard. | [Repository](https://github.com/EDATECHPAPA/orca-eda-regression) |
+| `edatechpapa.virtuoso-bridge-panel` | `v0.2.1` | trusted-worker | Monitor and inspect a local Virtuoso Bridge daemon. | [Repository](https://github.com/EDATECHPAPA/orca-virtuoso-bridge) |
+| `edatechpapa.lsf-slurm-monitor` | `v0.2.1` | trusted-worker | Monitor LSF and Slurm jobs in the active workspace. | [Repository](https://github.com/EDATECHPAPA/orca-lsf-slurm-monitor) |
+| `edatechpapa.csr-rdl-viewer` | `v0.2.1` | sandboxed-ui | Offline register map viewer for SystemRDL and CSR JSON. | [Repository](https://github.com/EDATECHPAPA/orca-csr-rdl-viewer) |
+| `edatechpapa.gds-preview` | `v0.2.1` | sandboxed-ui | View GDSII layouts offline. | [Repository](https://github.com/EDATECHPAPA/orca-gds-preview) |
+| `edatechpapa.eda-guard` | `v0.2.1` | trusted-worker | Refuses dangerous commands sent to terminals. | [Repository](https://github.com/EDATECHPAPA/orca-eda-guard) |
 
 ## License
 
